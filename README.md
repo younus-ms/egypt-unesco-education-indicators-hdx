@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل تحسّن إتمام المرحلة الابتدائية؟ وأين تبقى الفجوة بين المحافظات؟
+**Questions it answers:** Did primary completion improve, and where does the governorate gap remain?
+
 ### تطبيق تحليل ومحاكاة من بيانات معهد اليونسكو للإحصاء — ملف HTML واحد يعمل بدون إنترنت
 
 ---
@@ -159,3 +162,19 @@ CODE-GUIDE.md                 code explained part by part
 - Opens in a current Chrome, Edge or Firefox. No installation.
 - Numbers use Latin digits (1234.5) in both languages so they paste into Excel cleanly.
 - “Download CSV” writes UTF-8 with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/Egypt-UNESCO-Education.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/Egypt-UNESCO-Education.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
