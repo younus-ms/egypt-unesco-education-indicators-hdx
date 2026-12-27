@@ -1,4 +1,7 @@
 # تعليم مصر — اليونسكو | Egypt education — UNESCO (UIS via HDX)
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليل ومحاكاة من بيانات معهد اليونسكو للإحصاء — ملف HTML واحد يعمل بدون إنترنت
 
 ---
