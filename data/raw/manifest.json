@@ -1,0 +1,121 @@
+{
+ "EGY": {
+  "name": "unesco-data-for-egypt",
+  "title": "Egypt - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/9e132b3e-e64d-43c3-9185-7edea6ed8c0a/resource/afeba161-94a8-4641-8eb4-b30a9ba94526/download/sdg_data_egy.csv",
+   "opri_data": "https://data.humdata.org/dataset/9e132b3e-e64d-43c3-9185-7edea6ed8c0a/resource/c038ff5c-4391-48a5-9d4a-aa301649dfb9/download/opri_data_egy.csv",
+   "dem_data": "https://data.humdata.org/dataset/9e132b3e-e64d-43c3-9185-7edea6ed8c0a/resource/7243bde2-15d8-4424-969b-181e14a5f50a/download/dem_data_egy.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-02T21:03:34.257088"
+ },
+ "SAU": {
+  "name": "unesco-data-for-saudi-arabia",
+  "title": "Saudi Arabia - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/3951ec19-9c26-4d5d-a7c6-2d00316863d6/resource/fa0faca0-3445-4c6a-81d9-5ac07457f704/download/sdg_data_sau.csv",
+   "opri_data": "https://data.humdata.org/dataset/3951ec19-9c26-4d5d-a7c6-2d00316863d6/resource/bd578cf6-bc93-43dc-807e-7102e7d38654/download/opri_data_sau.csv",
+   "dem_data": "https://data.humdata.org/dataset/3951ec19-9c26-4d5d-a7c6-2d00316863d6/resource/137c375f-4934-403c-a3ee-267002985d3d/download/dem_data_sau.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-03T00:54:32.423978"
+ },
+ "MAR": {
+  "name": "unesco-data-for-morocco",
+  "title": "Morocco - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/df77c5a5-991e-4851-8fc0-70164a75d753/resource/22ad0007-62c8-480b-af4f-5182b4c49612/download/sdg_data_mar.csv",
+   "opri_data": "https://data.humdata.org/dataset/df77c5a5-991e-4851-8fc0-70164a75d753/resource/13956e3d-b127-47f8-ace3-e99d7fce3977/download/opri_data_mar.csv",
+   "dem_data": "https://data.humdata.org/dataset/df77c5a5-991e-4851-8fc0-70164a75d753/resource/8508cfdb-eaa6-4f0b-83f3-2b9ca043b398/download/dem_data_mar.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-02T23:12:24.544145"
+ },
+ "JOR": {
+  "name": "unesco-data-for-jordan",
+  "title": "Jordan - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/5f28386f-32dc-438a-a3b1-37e04a990861/resource/6686d9d8-fd69-4536-a275-f58e707b9b7d/download/sdg_data_jor.csv",
+   "opri_data": "https://data.humdata.org/dataset/5f28386f-32dc-438a-a3b1-37e04a990861/resource/9e4d092a-5dcb-4561-88ba-8f14d716b201/download/opri_data_jor.csv",
+   "dem_data": "https://data.humdata.org/dataset/5f28386f-32dc-438a-a3b1-37e04a990861/resource/2827f411-bfd4-448e-a843-a053eeb5af06/download/dem_data_jor.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-02T22:28:29.237202"
+ },
+ "TUR": {
+  "name": "unesco-data-for-turkey",
+  "title": "Turkey - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/1ea7af77-b173-42cd-a4f6-3e133bcd36e7/resource/8404037f-35cc-43b8-9d19-9e952b4aa592/download/sdg_data_tur.csv",
+   "dem_data": "https://data.humdata.org/dataset/1ea7af77-b173-42cd-a4f6-3e133bcd36e7/resource/e897d5ff-7274-43e3-867c-af80ee3d4b38/download/dem_data_tur.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2021-08-04T01:53:16.573379"
+ },
+ "ZAF": {
+  "name": "unesco-data-for-south-africa",
+  "title": "South Africa - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/d9209878-795f-4a8f-9d70-1d2f7074ef3a/resource/a40965e4-73b8-44bb-baab-93a0257d1fdc/download/sdg_data_zaf.csv",
+   "opri_data": "https://data.humdata.org/dataset/d9209878-795f-4a8f-9d70-1d2f7074ef3a/resource/639ad579-9bba-49ff-a52d-63fc7b74e373/download/opri_data_zaf.csv",
+   "dem_data": "https://data.humdata.org/dataset/d9209878-795f-4a8f-9d70-1d2f7074ef3a/resource/96c3e829-d9d9-4401-83b6-a2c30409cb4e/download/dem_data_zaf.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-03T02:47:24.422995"
+ },
+ "LBY": {
+  "name": "unesco-data-for-libya",
+  "title": "Libya - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/b654e3c8-19c8-405d-a219-e5ef452b5820/resource/5fe9b56c-6fdf-490a-b321-5594b6faa54f/download/sdg_data_lby.csv",
+   "opri_data": "https://data.humdata.org/dataset/b654e3c8-19c8-405d-a219-e5ef452b5820/resource/e261925d-4bbe-46ae-be35-97bec38206c2/download/opri_data_lby.csv",
+   "dem_data": "https://data.humdata.org/dataset/b654e3c8-19c8-405d-a219-e5ef452b5820/resource/e79b2d0a-2223-4a2b-add6-2ae458c1bdf4/download/dem_data_lby.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-02T22:53:22.336575"
+ },
+ "SDN": {
+  "name": "unesco-data-for-sudan",
+  "title": "Sudan - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/38f810c9-b6f3-4238-924c-484ae271ffa1/resource/3407347b-7e3e-4703-a0af-64e3d3052378/download/sdg_data_sdn.csv",
+   "opri_data": "https://data.humdata.org/dataset/38f810c9-b6f3-4238-924c-484ae271ffa1/resource/bd5e7746-8066-43bf-b913-2dea9cebe44d/download/opri_data_sdn.csv",
+   "dem_data": "https://data.humdata.org/dataset/38f810c9-b6f3-4238-924c-484ae271ffa1/resource/ea8ecb30-bd18-4e29-b90e-532c504453a3/download/dem_data_sdn.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-03T00:56:28.777593"
+ },
+ "PSE": {
+  "name": "unesco-data-for-state-of-palestine",
+  "title": "State of Palestine - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/6aefaca2-0904-43d5-b65b-7a1b2e184d0e/resource/94f95f47-02fb-422d-b0f8-440416ed0b8c/download/sdg_data_pse.csv",
+   "opri_data": "https://data.humdata.org/dataset/6aefaca2-0904-43d5-b65b-7a1b2e184d0e/resource/17cbc6cb-d80c-442c-8855-89f9a5142f6b/download/opri_data_pse.csv",
+   "dem_data": "https://data.humdata.org/dataset/6aefaca2-0904-43d5-b65b-7a1b2e184d0e/resource/0b1b5270-1cb7-4438-8342-aabd67012ce1/download/dem_data_pse.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-03T00:41:14.864393"
+ },
+ "ISR": {
+  "name": "unesco-data-for-israel",
+  "title": "Israel - Education Indicators",
+  "resources": {
+   "sdg_data": "https://data.humdata.org/dataset/3b315e3b-eca7-474b-ad2b-dc313f0afd2d/resource/80be3b5d-52a6-4100-bd49-53ff52898a6a/download/sdg_data_isr.csv",
+   "opri_data": "https://data.humdata.org/dataset/3b315e3b-eca7-474b-ad2b-dc313f0afd2d/resource/e1851765-35a8-465e-a651-68cdedf875c2/download/opri_data_isr.csv",
+   "dem_data": "https://data.humdata.org/dataset/3b315e3b-eca7-474b-ad2b-dc313f0afd2d/resource/dbecd4e6-8c99-4a2b-b7c8-28f42e8090a8/download/dem_data_isr.csv"
+  },
+  "license_id": "cc-by-igo",
+  "license_title": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+  "last_modified": "2026-03-02T22:20:55.366553"
+ }
+}

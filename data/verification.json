@@ -1,0 +1,264 @@
+{
+ "checked_at": "2026-12-26T17:50:00.806552Z",
+ "figures": [
+  {
+   "code": "GER.1",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 96.70738630245225,
+   "snapshot": 96.7074,
+   "app": 96.7
+  },
+  {
+   "code": "GER.1",
+   "country": "EGY",
+   "year": 1971,
+   "raw": 69.77127838134766,
+   "snapshot": 69.7713,
+   "app": 69.8
+  },
+  {
+   "code": "NERT.1.CP",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 96.48561369509896,
+   "snapshot": 96.4856,
+   "app": 96.5
+  },
+  {
+   "code": "GER.2",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 94.58533325847904,
+   "snapshot": 94.5853,
+   "app": 94.6
+  },
+  {
+   "code": "GER.3",
+   "country": "EGY",
+   "year": 2009,
+   "raw": 43.58398056030273,
+   "snapshot": 43.584,
+   "app": 43.6
+  },
+  {
+   "code": "GER.3",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 74.2001589765174,
+   "snapshot": 74.2002,
+   "app": 74.2
+  },
+  {
+   "code": "NER.02.CP",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 26.83456057923504,
+   "snapshot": 26.8346,
+   "app": 26.8
+  },
+  {
+   "code": "GER.5T8",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 38.03983465099471,
+   "snapshot": 38.0398,
+   "app": 38.0
+  },
+  {
+   "code": "CR.MOD.1",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 96.3499984741211,
+   "snapshot": 96.35,
+   "app": 96.4
+  },
+  {
+   "code": "CR.MOD.2",
+   "country": "EGY",
+   "year": 1990,
+   "raw": 54.43999862670898,
+   "snapshot": 54.44,
+   "app": 54.4
+  },
+  {
+   "code": "CR.MOD.3",
+   "country": "EGY",
+   "year": 2025,
+   "raw": 88.20999908447266,
+   "snapshot": 88.21,
+   "app": 88.2
+  },
+  {
+   "code": "SLE.1T3",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 10.89628982543945,
+   "snapshot": 10.8963,
+   "app": 10.9
+  },
+  {
+   "code": "ROFST.1.CP",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 3.514386304901043,
+   "snapshot": 3.5144,
+   "app": 3.5
+  },
+  {
+   "code": "OFST.1.CP",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 559709.0,
+   "snapshot": 559709.0,
+   "app": 559709.0
+  },
+  {
+   "code": "LR.AG15T99",
+   "country": "EGY",
+   "year": 2022,
+   "raw": 79.4531619498685,
+   "snapshot": 79.4532,
+   "app": 79.5
+  },
+  {
+   "code": "LR.AG15T24",
+   "country": "EGY",
+   "year": 2014,
+   "raw": 94.08,
+   "snapshot": 94.08,
+   "app": 94.1
+  },
+  {
+   "code": "LR.AG15T99.F",
+   "country": "EGY",
+   "year": 2022,
+   "raw": 73.2952391702726,
+   "snapshot": 73.2952,
+   "app": 73.3
+  },
+  {
+   "code": "FTP.1",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 66.16789462025906,
+   "snapshot": 66.1679,
+   "app": 66.2
+  },
+  {
+   "code": "TRTP.1",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 87.11880476883489,
+   "snapshot": 87.1188,
+   "app": 87.1
+  },
+  {
+   "code": "PTRHC.1.QUALIFIED",
+   "country": "EGY",
+   "year": 2022,
+   "raw": 36.10083653805961,
+   "snapshot": 36.1008,
+   "app": 36.1
+  },
+  {
+   "code": "XGDP.FSGOV",
+   "country": "EGY",
+   "year": 2008,
+   "raw": 3.760829925537109,
+   "snapshot": 3.7608,
+   "app": 3.8
+  },
+  {
+   "code": "GTVP.2T3.GPV",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 80.1113435994294,
+   "snapshot": 80.1113,
+   "app": 80.1
+  },
+  {
+   "code": "GER.1.GPIA",
+   "country": "EGY",
+   "year": 2024,
+   "raw": 0.9998657687273967,
+   "snapshot": 0.9999,
+   "app": 1.0
+  },
+  {
+   "code": "GER.1",
+   "country": "SAU",
+   "year": 2024,
+   "raw": 103.9844718594695,
+   "snapshot": 103.9845,
+   "app": 104.0
+  },
+  {
+   "code": "CR.MOD.1",
+   "country": "MAR",
+   "year": 2025,
+   "raw": 84.61000061035156,
+   "snapshot": 84.61,
+   "app": 84.6
+  },
+  {
+   "code": "GER.3",
+   "country": "JOR",
+   "year": 2024,
+   "raw": 82.36088437982755,
+   "snapshot": 82.3609,
+   "app": 82.4
+  },
+  {
+   "code": "GER.1",
+   "country": "ZAF",
+   "year": 2023,
+   "raw": 101.7722357934744,
+   "snapshot": 101.7722,
+   "app": 101.8
+  },
+  {
+   "code": "GER.1.GPIA",
+   "country": "MAR",
+   "year": 2024,
+   "raw": 0.9810076559078988,
+   "snapshot": 0.981,
+   "app": 0.98
+  }
+ ],
+ "passed": 28,
+ "total": 28,
+ "yearcounts": [
+  {
+   "code": "GER.1",
+   "country": "EGY",
+   "raw_n": 51,
+   "snap_n": 51
+  },
+  {
+   "code": "CR.MOD.1",
+   "country": "EGY",
+   "raw_n": 45,
+   "snap_n": 45
+  },
+  {
+   "code": "LR.AG15T99",
+   "country": "EGY",
+   "raw_n": 11,
+   "snap_n": 11
+  },
+  {
+   "code": "FTP.1",
+   "country": "EGY",
+   "raw_n": 40,
+   "snap_n": 40
+  },
+  {
+   "code": "XGDP.FSGOV",
+   "country": "EGY",
+   "raw_n": 23,
+   "snap_n": 23
+  }
+ ],
+ "yearcounts_passed": 5
+}
